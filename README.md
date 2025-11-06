@@ -1,12 +1,14 @@
-README's are Markdown files, ending with the .md extension. Markdown is a convenient syntax to generage formatted text. It's easy to pick up.
+# Pacific Trails Resort Website Final Project
 
-To view markdown, use https://markdown-it.github.io <br><br>
+## Project Goal
+This project was a hands-on exercise in using the **Fork and Clone Workflow** to simulate collaborative development, including merging feature branches and resolving conflicts.
 
-# Repository Name:  s10_pt_website_final   
-This repository is for students to demonstrate their Git and GitHub skills.<br><br><br><br><br>  
+---
 
-## Project Descripton: 
-\<*insert your project description here when instructed*><br><br><br><br><br>
-             
-## Practice working in detached HEAD mode:
-Secret phrase: \<*i*nsert secret-phrasse here when instructed*>
+### Key Takeaways
+
+1.  **Time Travel Secret:** The secret phrase from commit 9da42f0 is: **[INSERT SECRET PHRASE HERE]**
+2.  *Git branching* and merging are essential skills.
+3.  We used the `git merge` command repeatedly.
+
+[My Final Repository Link](https://github.com/luxo459/s10-pt-website-final)
