@@ -7,7 +7,7 @@ This project was a hands-on exercise in using the **Fork and Clone Workflow** to
 
 ### Key Takeaways
 
-1.  **Time Travel Secret:** The secret phrase from commit 9da42f0 is: **[INSERT SECRET PHRASE HERE]**
+1.  **Time Travel Secret:** The secret phrase from commit 9da42f0 is: **[Secret phrase: \<*i*nsert secret-phrasse here when instructed*>]**
 2.  *Git branching* and merging are essential skills.
 3.  We used the `git merge` command repeatedly.
 
